@@ -46,7 +46,7 @@
     <rect x="676" y="16" width="164" height="54" rx="7" fill="#eef3f8" fill-opacity="0.7" stroke="#cdd9e5" stroke-width="1" />
     <circle cx="692" cy="33" r="3.5" fill="#b45309" class="led-pulse" />
     <text x="703" y="37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#16202a">SYS: ONLINE</text>
-    <text x="690" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#516275">REV 2.0 · LOCAL PREVIEW</text>
+    <text x="690" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#516275">REV 2.0 · LIVE SYNC</text>
   
   </g>
   <rect x="0.5" y="0.5" width="859" height="87" rx="10" ry="10" fill="none" stroke="#cdd9e5" stroke-width="1" />

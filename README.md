@@ -53,34 +53,34 @@
 ## Featured Projects
 
 <p align="center">
-  <a href="https://github.com/leanwell/echo-windows">
+  <a href="https://github.com/leanwell/Downloader">
       <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg" />
-  <img src="assets/project-1-dark.svg" alt="echo-windows repository card" width="420" />
+  <img src="assets/project-1-dark.svg" alt="Downloader repository card" width="420" />
 </picture>
     </a>
-  <a href="https://github.com/leanwell/sparkihub">
+  <a href="https://github.com/leanwell/echo-windows">
       <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg" />
-  <img src="assets/project-2-dark.svg" alt="sparkihub repository card" width="420" />
+  <img src="assets/project-2-dark.svg" alt="echo-windows repository card" width="420" />
 </picture>
     </a>
 </p>
 <p align="center">
-  <a href="https://github.com/leanwell/esp32lyrics">
+  <a href="https://github.com/leanwell/TLauncher">
       <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg" />
-  <img src="assets/project-3-dark.svg" alt="esp32lyrics repository card" width="420" />
+  <img src="assets/project-3-dark.svg" alt="TLauncher repository card" width="420" />
 </picture>
     </a>
-  <a href="https://github.com/leanwell/rmRFbg">
+  <a href="https://github.com/leanwell/esp32lyrics">
       <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg" />
-  <img src="assets/project-4-dark.svg" alt="rmRFbg repository card" width="420" />
+  <img src="assets/project-4-dark.svg" alt="esp32lyrics repository card" width="420" />
 </picture>
     </a>
 </p>

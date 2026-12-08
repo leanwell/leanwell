@@ -37,16 +37,16 @@
       </g>
     
     
-    <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#16202a">rmRFbg</text>
-    <text x="20" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#516275">Remove background from images</text>
+    <text x="20" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#16202a">esp32lyrics</text>
+    <text x="20" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#516275">Experimental hardware &amp; software project.</text>
 
     <line x1="20" y1="116" x2="400" y2="116" stroke="#cdd9e5" stroke-width="1" stroke-dasharray="2 3" />
 
-    <circle cx="25" cy="131" r="4.5" fill="#3178c6" />
-    <text x="36" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">TypeScript</text>
+    <circle cx="25" cy="131" r="4.5" fill="#f34b7d" />
+    <text x="36" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">C++</text>
 
-    <text x="195" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#516275">★ 1</text>
-    <text x="265" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#516275">⑂ 0</text>
+    <text x="195" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#516275">★ 4</text>
+    <text x="265" y="135" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#516275">⑂ 1</text>
 
     <text x="400" y="135" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f766e">OPEN REPO ↗</text>
   
