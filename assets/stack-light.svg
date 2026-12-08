@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="368" viewBox="0 0 860 368" role="img" aria-label="SCHEMATIC // TECH STACK &amp; HARDWARE">
+  <defs>
+    <pattern id="bp-grid-stack-light" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e2eaf2" stroke-width="0.75" />
+    </pattern>
+    <clipPath id="bp-clip-stack-light">
+      <rect x="0.5" y="0.5" width="859" height="367" rx="10" ry="10" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes bpPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .led-pulse { animation: bpPulse 2.4s ease-in-out infinite; }
+    
+  </style>
+  <g clip-path="url(#bp-clip-stack-light)">
+    <rect x="0" y="0" width="860" height="368" fill="#ffffff" />
+    <rect x="0" y="0" width="860" height="368" fill="url(#bp-grid-stack-light)" opacity="0.85" />
+    
+      <g class="bp-header">
+        <rect x="0" y="0" width="860" height="34" fill="#eef3f8" fill-opacity="0.55" />
+        <line x1="0" y1="34" x2="860" y2="34" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="18" cy="17" r="3.5" fill="#0f766e" />
+        <text x="30" y="21" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#16202a">SCHEMATIC // TECH STACK &amp; HARDWARE</text>
+        <text x="842" y="21" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.8" fill="#516275">FULL-STACK + MECHATRONICS</text>
+      </g>
+    
+    
+      <g opacity="0.32" stroke="#0f766e" stroke-width="1" fill="none">
+        <path d="M 764 368 L 764 358 L 782 346 L 826 346" />
+        <circle cx="826" cy="346" r="2.2" fill="#ffffff" />
+        <circle cx="782" cy="346" r="1.6" fill="#0f766e" />
+      </g>
+    
+    
+      <circle cx="26" cy="48" r="3" fill="#0f766e" />
+      <text x="36" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#516275">LANGUAGES</text>
+    
+        <rect x="22" y="62" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="32" cy="74" r="2.2" fill="#0f766e" />
+        <text x="39" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Rust</text>
+      
+        <rect x="82" y="62" width="46" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="92" cy="74" r="2.2" fill="#0f766e" />
+        <text x="99" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">C++</text>
+      
+        <rect x="136" y="62" width="46" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="146" cy="74" r="2.2" fill="#0f766e" />
+        <text x="153" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">C</text>
+      
+        <rect x="190" y="62" width="95" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="200" cy="74" r="2.2" fill="#0f766e" />
+        <text x="207" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">TypeScript</text>
+      
+        <rect x="293" y="62" width="95" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="303" cy="74" r="2.2" fill="#0f766e" />
+        <text x="310" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">JavaScript</text>
+      
+        <rect x="396" y="62" width="67" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="406" cy="74" r="2.2" fill="#0f766e" />
+        <text x="413" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Python</text>
+      
+        <rect x="471" y="62" width="67" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="481" cy="74" r="2.2" fill="#0f766e" />
+        <text x="488" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Kotlin</text>
+      
+        <rect x="546" y="62" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="556" cy="74" r="2.2" fill="#0f766e" />
+        <text x="563" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Java</text>
+      
+        <rect x="606" y="62" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="616" cy="74" r="2.2" fill="#0f766e" />
+        <text x="623" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Dart</text>
+      
+        <rect x="666" y="62" width="46" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="676" cy="74" r="2.2" fill="#0f766e" />
+        <text x="683" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">PHP</text>
+      
+        <rect x="720" y="62" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="730" cy="74" r="2.2" fill="#0f766e" />
+        <text x="737" y="77.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">HTML5</text>
+      
+        <rect x="22" y="94" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="32" cy="106" r="2.2" fill="#0f766e" />
+        <text x="39" y="109.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">CSS3</text>
+      
+      <circle cx="26" cy="136" r="3" fill="#0284c7" />
+      <text x="36" y="140" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#516275">FRONTEND &amp; MOBILE</text>
+    
+        <rect x="22" y="150" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="32" cy="162" r="2.2" fill="#0284c7" />
+        <text x="39" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">React</text>
+      
+        <rect x="90" y="150" width="109" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="100" cy="162" r="2.2" fill="#0284c7" />
+        <text x="107" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">React Native</text>
+      
+        <rect x="207" y="150" width="74" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="217" cy="162" r="2.2" fill="#0284c7" />
+        <text x="224" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Next.js</text>
+      
+        <rect x="289" y="150" width="67" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="299" cy="162" r="2.2" fill="#0284c7" />
+        <text x="306" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Vue.js</text>
+      
+        <rect x="364" y="150" width="74" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="374" cy="162" r="2.2" fill="#0284c7" />
+        <text x="381" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Flutter</text>
+      
+        <rect x="446" y="150" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="456" cy="162" r="2.2" fill="#0284c7" />
+        <text x="463" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Expo</text>
+      
+        <rect x="506" y="150" width="109" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="516" cy="162" r="2.2" fill="#0284c7" />
+        <text x="523" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Tailwind CSS</text>
+      
+        <rect x="623" y="150" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="633" cy="162" r="2.2" fill="#0284c7" />
+        <text x="640" y="165.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Vite</text>
+      
+      <circle cx="26" cy="192" r="3" fill="#0f766e" />
+      <text x="36" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#516275">BACKEND &amp; DATA</text>
+    
+        <rect x="22" y="206" width="74" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="32" cy="218" r="2.2" fill="#0f766e" />
+        <text x="39" y="221.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Node.js</text>
+      
+        <rect x="104" y="206" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="114" cy="218" r="2.2" fill="#0f766e" />
+        <text x="121" y="221.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">.NET</text>
+      
+        <rect x="164" y="206" width="81" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="174" cy="218" r="2.2" fill="#0f766e" />
+        <text x="181" y="221.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Firebase</text>
+      
+        <rect x="253" y="206" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="263" cy="218" r="2.2" fill="#0f766e" />
+        <text x="270" y="221.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">MySQL</text>
+      
+        <rect x="321" y="206" width="67" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="331" cy="218" r="2.2" fill="#0f766e" />
+        <text x="338" y="221.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Vercel</text>
+      
+      <circle cx="26" cy="248" r="3" fill="#b45309" />
+      <text x="36" y="252" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#516275">HARDWARE &amp; EMBEDDED</text>
+    
+        <rect x="22" y="262" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="32" cy="274" r="2.2" fill="#b45309" />
+        <text x="39" y="277.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">ESP32</text>
+      
+        <rect x="90" y="262" width="74" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="100" cy="274" r="2.2" fill="#b45309" />
+        <text x="107" y="277.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Arduino</text>
+      
+        <rect x="172" y="262" width="109" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="182" cy="274" r="2.2" fill="#b45309" />
+        <text x="189" y="277.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Raspberry Pi</text>
+      
+        <rect x="289" y="262" width="159" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="299" cy="274" r="2.2" fill="#b45309" />
+        <text x="306" y="277.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">3D Printing (Bambu)</text>
+      
+      <circle cx="26" cy="304" r="3" fill="#0284c7" />
+      <text x="36" y="308" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#516275">DESIGN &amp; TOOLS</text>
+    
+        <rect x="22" y="318" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="32" cy="330" r="2.2" fill="#0284c7" />
+        <text x="39" y="333.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Figma</text>
+      
+        <rect x="90" y="318" width="74" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="100" cy="330" r="2.2" fill="#0284c7" />
+        <text x="107" y="333.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Blender</text>
+      
+        <rect x="172" y="318" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="182" cy="330" r="2.2" fill="#0284c7" />
+        <text x="189" y="333.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Adobe</text>
+      
+        <rect x="240" y="318" width="60" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="250" cy="330" r="2.2" fill="#0284c7" />
+        <text x="257" y="333.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Canva</text>
+      
+        <rect x="308" y="318" width="52" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="318" cy="330" r="2.2" fill="#0284c7" />
+        <text x="325" y="333.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">GIMP</text>
+      
+        <rect x="368" y="318" width="46" height="24" rx="5" fill="#eef3f8" stroke="#cdd9e5" stroke-width="1" />
+        <circle cx="378" cy="330" r="2.2" fill="#0284c7" />
+        <text x="385" y="333.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="600" fill="#16202a">Git</text>
+      
+  </g>
+  <rect x="0.5" y="0.5" width="859" height="367" rx="10" ry="10" fill="none" stroke="#cdd9e5" stroke-width="1" />
+  <g stroke="#0f766e" stroke-width="1.5" fill="none" stroke-linecap="square" opacity="0.75">
+    <path d="M 1 11 L 1 1 L 11 1" />
+    <path d="M 849 1 L 859 1 L 859 11" />
+    <path d="M 1 357 L 1 367 L 11 367" />
+    <path d="M 849 367 L 859 367 L 859 357" />
+  </g>
+</svg>
