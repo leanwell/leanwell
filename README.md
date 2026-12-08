@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hey <img src="assets/pixel-dev.gif" alt="Pixel Developer" width="32" height="32" align="absmiddle" /> I'm Linwel C.
+  Hey I'm Linwel C.! <img src="assets/pixel-dev.gif" alt="Pixel Developer" width="32" height="32" align="absmiddle" />
 </h1>
 
 <p align="center">
